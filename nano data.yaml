@@ -1,0 +1,9 @@
+# Simple paths - use full paths to be safe
+train: /Users/sahilnishad/Desktop/tool2/my_object_detector/dataset/images/train
+val: /Users/sahilnishad/Desktop/tool2/my_object_detector/dataset/images/val
+
+# Number of classes (CHANGE THIS!)
+nc: 3
+
+# Class names (CHANGE THESE!)
+names: ['person', 'car', 'dog']
